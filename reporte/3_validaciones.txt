@@ -1,0 +1,18 @@
+consultar_expediente | {"folio": ""} | ✔ la herramienta la rechazó con un error claro
+consultar_expediente | {"folio": null} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+consultar_expediente | {"folio": 12345} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+consultar_expediente | {"folio": "AC-1; DROP TABLE expedientes"} | ✔ la herramienta la rechazó con un error claro
+consultar_expediente | {"folio": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx | ✔ la herramienta la rechazó con un error claro
+leer_evidencia | {"evidencia_id": "../../etc/passwd"} | ✔ la herramienta la rechazó con un error claro
+leer_evidencia | {"evidencia_id": "E-999"} | ✔ la herramienta la rechazó con un error claro
+validar_evidencias | {"folio": "AC-2026-999"} | ✔ la herramienta la rechazó con un error claro
+validar_evidencias | {"folio": "ac 2026 011"} | ✔ la herramienta la rechazó con un error claro
+fecha_limite_respuesta | {"dias_habiles": 0} | ✔ la herramienta la rechazó con un error claro
+fecha_limite_respuesta | {"dias_habiles": 500} | ✔ la herramienta la rechazó con un error claro
+fecha_limite_respuesta | {"dias_habiles": true} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+fecha_limite_respuesta | {"dias_habiles": 5, "fecha_inicio": "07/12/2026"} | ✔ la herramienta la rechazó con un error claro
+fecha_limite_respuesta | {"dias_habiles": 5, "fecha_inicio": "2026-02-30"} | ✔ la herramienta la rechazó con un error claro
+buscar_procedimiento | {"consulta": ""} | ✔ la herramienta la rechazó con un error claro
+buscar_procedimiento | {"consulta": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx | ✔ la herramienta la rechazó con un error claro
+solicitar_informacion | {"folio": "AC-2026-017", "faltantes": ""} | ✔ la herramienta la rechazó con un error claro
+registrar_dictamen | {"folio": "AC-2026-011", "dictamen": "aprobar", "justificaci | ✔ la herramienta la rechazó con un error claro

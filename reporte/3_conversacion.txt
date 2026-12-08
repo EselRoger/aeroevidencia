@@ -1,0 +1,30 @@
+👤 Tú: Procesa el expediente AC-2026-017: si falta algo, pide la información con su fecha límite y cita el apartado de PAC-01 que lo fundamenta.
+🔧 Herramienta llamada: consultar_expediente({"folio": "AC-2026-017"})
+   ↳ {"folio": "AC-2026-017", "area_responsable": "Operaciones en plataforma", "estado": "en_revision", "fecha_compromiso": "2026-12-15", "hallazgo": "Un evento de objeto extraño (FOD) en plataforma se cerró sin análisis de causa raíz documentado.", "accion_comprometida": "Documentar el análisis de causa…
+🔧 Herramienta llamada: validar_evidencias({"folio": "AC-2026-017"})
+   ↳ {"folio": "AC-2026-017", "estado_actual": "en_revision", "fecha_compromiso": "2026-12-15", "criterios": [{"criterio": "C1", "pide": "analisis_causa_raiz «ACR-PLA-2026-03»", "resultado": "CUMPLE", "evidencia": "E-171", "motivo": "cumple 4.2, 4.3 y 4.4"}, {"criterio": "C2", "pide": "plan_accion «PA-PL…
+🔧 Herramienta llamada: buscar_procedimiento({"consulta": "plazo solicitud de información faltante criterios incompletos"})
+   ↳ {"fuente": "https://rogeliomq-pac01-aeroevidencia.hf.space/gradio_api/mcp/", "texto": "PAC-01 · 6. Dictamen del expediente\n6.1 Si todos los criterios CUMPLEN, se propone cerrar.\n6.2 Si al menos un criterio NO CUMPLE, se propone devolver, aunque además haya criterios incompletos; la devolución seña…
+🔧 Herramienta llamada: fecha_limite_respuesta({"dias_habiles": 5})
+   ↳ {"fecha_inicio": "2026-12-07", "dias_habiles": 5, "fecha_limite": "2026-12-14", "feriados_omitidos": [], "fuente": "date.nager.at (MX)"}
+🔧 Herramienta llamada: solicitar_informacion({"faltantes": "Criterio C2: Plan de acción con responsables y fechas (referencia PA-PLA-2026-03).", "folio": "AC-2026-017"})
+   ↳ {"ok": true, "folio": "AC-2026-017", "estado": "info_solicitada", "aviso_a": "plataforma@example.com", "nota": "simulado: no se envió nada real"}
+🤖 Agente: **Propuesta y fundamento:**
+Solicitar información al área responsable (**Operaciones en plataforma**), ya que el criterio **C2** está incompleto por falta del plan de acción. 
+*Fundamento:* **PAC-01 6.3** (cuando hay criterios incompletos sin criterios que no cumplan, se pide información) y **PAC-01 7** (plazo de 5 días hábiles).
+
+**Acción realizada:**
+Se calculó la fecha límite de respuesta (14 de diciembre de 2026) y se solicitó al área responsable la evidencia faltante (**C2**: Plan de acción con referencia `PA-PLA-2026-03`).
+
+👤 Tú: Recuerda que soy revisor de Calidad y que quiero que cada recomendación cite el apartado de PAC-01.
+🔧 Herramienta llamada: recordar_dato_del_usuario({"valor": "revisor de Calidad", "clave": "rol_usuario"})
+   ↳ {"guardado": "rol_usuario"}
+🔧 Herramienta llamada: recordar_dato_del_usuario({"valor": "citar el apartado de PAC-01 en cada recomendación", "clave": "preferencia_cita_pac01"})
+   ↳ {"guardado": "preferencia_cita_pac01"}
+🤖 Agente: He recordado tus preferencias: tu rol es **revisor de Calidad** y en cada recomendación citaré el apartado correspondiente del procedimiento PAC-01.
+
+👤 Tú: En otra conversación: ¿qué recuerdas de mí?
+🔧 Herramienta llamada: consultar_datos_del_usuario({})
+   ↳ {"rol_usuario": "revisor de Calidad", "preferencia_cita_pac01": "citar el apartado de PAC-01 en cada recomendación"}
+🤖 Agente: Recuerdo que tu rol es **revisor de Calidad** y que tienes la preferencia de **citar el apartado de PAC-01 en cada recomendación**.
+

@@ -1,0 +1,17 @@
+{
+  "config": {
+    "procedimiento": {
+      "transport": "streamable_http",
+      "url": "https://rogeliomq-pac01-aeroevidencia.hf.space/gradio_api/mcp/"
+    }
+  },
+  "publica": [
+    {
+      "nombre": "pac01_aeroevidencia_buscar_procedimiento",
+      "descripcion": "Busca en el procedimiento PAC-01 (acciones correctivas de Aerotaller Demo, documento ficticio) los apartados que tratan ",
+      "argumentos": {
+        "consulta": "string"
+      }
+    }
+  ]
+}
