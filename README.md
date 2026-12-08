@@ -26,11 +26,12 @@ La decisión final es humana: el agente recomienda y la persona de Calidad aprue
 - Conexión a internet (servidor MCP en Hugging Face y API Nager.Date).
 
 ## Instalación (paso a paso)
-1. `python -m venv .venv`
-2. Activa el entorno: `source .venv/bin/activate` (macOS/Linux) o `.venv\Scripts\activate` (Windows)
-3. `pip install -r requirements.txt`
-4. Copia `env_example` a `.env` (`cp env_example .env` en macOS/Linux, `copy env_example .env` en Windows) y pega TU llave de Gemini. El archivo `.env` NO se sube: está en `.gitignore`.
-5. **Arranque:** `python src/main.py`
+1. Descarga el repositorio (Code → Download ZIP) y descomprímelo en una carpeta que no esté sincronizada (OneDrive, iCloud). En Windows, el ZIP crea una carpeta dentro de otra: entra a la que contiene `requirements.txt`.
+2. Crea el entorno: `python -m venv .venv`. En Windows, si `python` no responde, instala Python 3.13 (`winget install Python.Python.3.13`) y usa `py -m venv .venv`.
+3. Activa el entorno: `source .venv/bin/activate` (macOS/Linux) o `.venv\Scripts\Activate.ps1` (Windows PowerShell; si lo bloquea, ejecuta antes `Set-ExecutionPolicy -Scope Process Bypass`).
+4. `pip install -r requirements.txt`
+5. Copia `env_example` a `.env` (`cp env_example .env` en macOS/Linux, `copy env_example .env` en Windows). Abre `.env`, reemplaza `pega-aqui-tu-llave` por TU llave de Gemini y guarda. El `.env` NO se sube: está en `.gitignore`.
+6. **Arranque:** `python src/main.py` (en Windows: `python src\main.py`)
 
 ## Cómo probarlo
 Escribe tu nombre de usuario y después una solicitud, por ejemplo:
